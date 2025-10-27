@@ -1,0 +1,49 @@
+<JoystickScreen>
+    name: "joystick"
+    #TODO: Your Joystick Screen should have 4 widgets -- an ImageButton and three labels - DONE
+    ImageButton:
+        id: cat
+        center_x: root.width * root.x
+        center_y: root.height * root.y
+        on_press: root.switch_screen_main()
+        source: root.cat_path
+        size_hint: (0.15, 0.15)
+
+    Label:
+        id: button_status
+        pos_hint: {"x": 0.5, "y": 0.95}
+        text: "No Buttons Pressed"
+        color: 0, 0, 0, 1
+        font_size: 20
+        size_hint: (0, 0)
+        halign: "center"
+
+    Label:
+        id: x_status
+        pos_hint: {"x": 0.25, "y": 0.9}
+        color: 0, 0, 0, 1
+        font_size: 20
+        size_hint: (0, 0)
+        halign: "center"
+        text: "x: 0"
+
+    Label:
+        id: y_status
+        pos_hint: {"x": 0.75, "y": 0.9}
+        color: 0, 0, 0, 1
+        font_size: 20
+        size_hint: (0, 0)
+        halign: "center"
+        text: "y: 0"
+
+    #TODO ImageButton: The button should be centered on the screen and allow you to switch back to the main screen. - Need help centering
+    #TODO ImageButton: When clicked the button should play an animation before switching screens
+    #TODO ImageButton: Choose any image for the button background - DONE
+    # Check out source code https://github.com/dpengineering/RaspberryPiCommon/blob/master/pidev/kivy/ImageButton.py
+    #TODO: Have the joystick control the button's position - DONE minus joystick drift
+
+    #TODO Pressed Label: This label should start off by displaying "No Buttons Pressed" on the top center of screen - DONE
+    #TODO Pressed Label: When you click any button(s) on the joystick, those button numbers should be displayed.- DONE
+
+    #TODO X & Y Labels: The two remaining labels should always be displaying the X and Y coordinates of the joystick.
+    #TODO X & Y Labels: Position in the top left and right of screen
